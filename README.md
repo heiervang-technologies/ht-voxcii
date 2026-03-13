@@ -1,4 +1,8 @@
-<h1 align="center">voxcii</h1>
+<h1 align="center">ht-voxcii</h1>
+
+<p align="center">
+<i>Heiervang Technologies fork of <a href="https://github.com/ashish0kumar/voxcii">voxcii</a></i>
+</p>
 
 <p align="center">
 Terminal-based ASCII 3D model viewer written in C++
@@ -7,6 +11,30 @@ Terminal-based ASCII 3D model viewer written in C++
 <p align="center">
 <img src="https://github.com/user-attachments/assets/540dbbcf-1fdb-4e7d-a7fb-486366302226" width="70%" />
 </p>
+
+<p align="center">
+<a href="https://github.com/orgs/heiervang-technologies/discussions">HT Discussions</a> |
+<a href="https://github.com/orgs/heiervang-technologies/discussions/3">Fork Management Guide</a> |
+<a href="https://github.com/ashish0kumar/voxcii">Upstream: ashish0kumar/voxcii</a>
+</p>
+
+---
+
+## HT Fork Changes
+
+This is the [Heiervang Technologies](https://github.com/heiervang-technologies) fork of [voxcii](https://github.com/ashish0kumar/voxcii). The `ht` branch contains the following changes on top of upstream `main`:
+
+| Change | Description | Contributed back? |
+|--------|-------------|-------------------|
+| *No changes yet* | Fork just initialized | - |
+
+### Branch Strategy
+
+- **`main`** — Clean mirror of upstream `main`. Never commit directly.
+- **`ht`** — Default branch. All HT-specific changes live here.
+
+For questions or discussion, visit the [HT Discussions page](https://github.com/orgs/heiervang-technologies/discussions).
+See the [Fork Management Guide](https://github.com/orgs/heiervang-technologies/discussions/3) for branch conventions and sync workflow.
 
 ---
 
